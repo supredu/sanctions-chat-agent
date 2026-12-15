@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-14T17:54:41+00:00",
+  "updated_at": "2026-12-15T22:01:42+00:00",
   "rebuilt_index": true,
   "sources": [
     {
       "key": "ofac",
       "url": "https://sanctionslistservice.ofac.treas.gov/api/download/sdn_advanced.xml",
       "path": "source_files/sdn_advanced.xml",
-      "bytes": 129168826,
-      "sha256": "6bd2972b60f5a2c606e533641d130f490489f2c2197e5cbf95f88132c0f1d418",
-      "updated_at": "2026-12-14T17:54:24+00:00"
+      "bytes": 129217162,
+      "sha256": "bcc8a793ea491e9dded27f04ae93782cf7e9b10f508db6b35b19235af7f4d5f7",
+      "updated_at": "2026-12-15T22:01:30+00:00"
     },
     {
       "key": "uk",
       "url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
       "path": "source_files/UK-Sanctions-List.xml",
-      "bytes": 22303367,
-      "sha256": "8c92d9c2c7b8f0826742fdc11a10a0ce24e92a6c1c4505cd723a9a3ce79af15c",
-      "updated_at": "2026-12-14T17:54:25+00:00"
+      "bytes": 22316585,
+      "sha256": "fc46bf555940aa2b13455766ed4752206177f7d0d8e276a4a9246c8a2fb06b0c",
+      "updated_at": "2026-12-15T22:01:31+00:00"
     }
   ]
 }
