@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:01:42+00:00",
+  "updated_at": "2026-12-16T13:41:41+00:00",
   "rebuilt_index": true,
   "sources": [
     {
@@ -8,15 +8,15 @@
       "path": "source_files/sdn_advanced.xml",
       "bytes": 129217162,
       "sha256": "bcc8a793ea491e9dded27f04ae93782cf7e9b10f508db6b35b19235af7f4d5f7",
-      "updated_at": "2026-12-15T22:01:30+00:00"
+      "updated_at": "2026-12-16T13:41:27+00:00"
     },
     {
       "key": "uk",
       "url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
       "path": "source_files/UK-Sanctions-List.xml",
-      "bytes": 22316585,
-      "sha256": "fc46bf555940aa2b13455766ed4752206177f7d0d8e276a4a9246c8a2fb06b0c",
-      "updated_at": "2026-12-15T22:01:31+00:00"
+      "bytes": 22312006,
+      "sha256": "43243e48ca72365d3831aa4158896dd77ef0122b9db2e44191bae9f467a6904a",
+      "updated_at": "2026-12-16T13:41:28+00:00"
     }
   ]
 }
