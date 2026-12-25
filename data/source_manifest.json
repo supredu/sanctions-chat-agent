@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:12:45+00:00",
+  "updated_at": "2026-12-25T09:24:09+00:00",
   "rebuilt_index": true,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "path": "source_files/sdn_advanced.xml",
       "bytes": 129304893,
       "sha256": "615a2aa67147195a906937ca4663594820519be455993928f71224e0cade87b5",
-      "updated_at": "2026-12-24T09:12:26+00:00"
+      "updated_at": "2026-12-25T09:23:57+00:00"
     },
     {
       "key": "uk",
@@ -16,7 +16,7 @@
       "path": "source_files/UK-Sanctions-List.xml",
       "bytes": 22310514,
       "sha256": "47e22a93a4c0a02212d40941bd51278aca307fc8b91b6397f925455a66f41fc0",
-      "updated_at": "2026-12-24T09:12:28+00:00"
+      "updated_at": "2026-12-25T09:23:58+00:00"
     }
   ]
 }
